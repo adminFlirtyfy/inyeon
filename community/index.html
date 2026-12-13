@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#15141a">
+  <title>Open in InyeonAI</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/css/styles.css">
+  <style>
+    .share-wrap { min-height: 100vh; display: flex; flex-direction: column;
+                  align-items: center; justify-content: center; text-align: center;
+                  padding: 2rem 1rem; gap: 1rem; }
+    .share-actions { display: flex; flex-direction: column; gap: .75rem; width: 100%; max-width: 320px; }
+    #open { display: none; }
+  </style>
+</head>
+<body>
+  <main class="share-wrap">
+    <img src="/assets/logo-mark.png" alt="InyeonAI logo" width="56" height="56">
+    <h1>Open this in InyeonAI</h1>
+    <p>Someone shared something with you. Continue in the app.</p>
+    <div class="share-actions">
+      <a id="open" class="btn-primary" href="#">Open in app</a>
+      <a class="btn-outline" href="https://play.google.com/store/apps/details?id=com.inyeonai.app">Get it on Google Play</a>
+      <a href="/" style="opacity:.7">Visit inyeonai.com</a>
+    </div>
+  </main>
+<script>
+(function () {
+  var PACKAGE = "com.inyeonai.app";
+  var store = "https://play.google.com/store/apps/details?id=" + PACKAGE;
+
+  // token from ?t=/abc... or from /s/abc...
+  var t = (new URLSearchParams(location.search).get("t") || "").replace(/^\/+/, "");
+  if (!t) {
+    var m = location.pathname.match(/^\/s\/([0-9a-f]{32})\/?$/);
+    if (m) t = m[1];
+  }
+  if (!/^[0-9a-f]{32}$/.test(t)) return;   // invalid token, leave button hidden
+
+  var btn = document.getElementById("open");
+  btn.href = "intent://www.inyeonai.com/s?t=" + encodeURIComponent("/" + t) +
+             "#Intent;scheme=https;package=" + PACKAGE +
+             ";S.browser_fallback_url=" + encodeURIComponent(store) + ";end";
+  btn.style.display = "inline-block";
+})();
+</script>
+</body>
+</html>
