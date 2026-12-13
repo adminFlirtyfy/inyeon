@@ -1,23 +1,43 @@
 {
-  "version": 2,
   "cleanUrls": true,
   "trailingSlash": false,
 
   "redirects": [
     {
-      "source": "/(.*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "inyeonai.com"
-        }
-      ],
-      "destination": "https://www.inyeonai.com/$1",
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "inyeonai.com" }],
+      "destination": "https://www.inyeonai.com/:path",
       "permanent": true
     }
   ],
 
+  "rewrites": [
+    { "source": "/s/:token", "destination": "/s/index.html" },
+    { "source": "/sitemap.xml", "destination": "/public/sitemap.xml" },
+    { "source": "/robots.txt", "destination": "/public/robots.txt" },
+    { "source": "/llms.txt", "destination": "/public/llms.txt" },
+    { "source": "/llms-full.txt", "destination": "/public/llms-full.txt" },
+    { "source": "/og-image.jpg", "destination": "/public/app-logo.jpg" },
+    { "source": "/app-logo.jpg", "destination": "/public/app-logo.jpg" },
+    { "source": "/favicon.ico", "destination": "/public/favicon.ico" },
+    { "source": "/favicon-16x16.png", "destination": "/public/favicon-16x16.png" },
+    { "source": "/favicon-32x32.png", "destination": "/public/favicon-32x32.png" },
+    { "source": "/favicon-48x48.png", "destination": "/public/favicon-48x48.png" },
+    { "source": "/gma8rxvz51ag299tyz3a81gdutcs6jxj.txt", "destination": "/public/gma8rxvz51ag299tyz3a81gdutcs6jxj.txt" },
+    { "source": "/6d64bcd03ff94a4094bd6f380ad76700.txt", "destination": "/public/6d64bcd03ff94a4094bd6f380ad76700.txt" },
+    { "source": "/yandex_e06a10bdb506dce7.html", "destination": "/public/yandex_e06a10bdb506dce7.html" },
+    { "source": "/lvu83gh7rekn4rmbjrgcyboagigrzx.html", "destination": "/public/lvu83gh7rekn4rmbjrgcyboagigrzx.html" },
+    { "source": "/googleaed1d32c1fbbd602.html", "destination": "/public/googleaed1d32c1fbbd602.html" }
+  ],
+
   "headers": [
+    {
+      "source": "/.well-known/assetlinks.json",
+      "headers": [
+        { "key": "Content-Type", "value": "application/json" },
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
+      ]
+    },
     {
       "source": "/(.*)",
       "headers": [
@@ -29,35 +49,5 @@
         { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://launchigniter.com https://www.shipit.buzz https://www.bing.com https://*.bing.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://www.bing.com https://*.bing.com https://*.clarity.ms; frame-src 'self' https://www.bing.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self';" }
       ]
     }
-  ],
-
-  "builds": [
-    { "src": "*.html", "use": "@vercel/static" },
-    { "src": "css/**", "use": "@vercel/static" },
-    { "src": "js/**", "use": "@vercel/static" },
-    { "src": "assets/**", "use": "@vercel/static" },
-    { "src": "public/**/*", "use": "@vercel/static" },
-    { "src": "scripts/**/*", "use": "@vercel/static" },
-    { "src": "blog/**/*", "use": "@vercel/static" }
-  ],
-
-  "routes": [
-    { "src": "/sitemap.xml", "dest": "/public/sitemap.xml" },
-    { "src": "/robots.txt", "dest": "/public/robots.txt" },
-    { "src": "/llms.txt", "dest": "/public/llms.txt" },
-    { "src": "/llms-full.txt", "dest": "/public/llms-full.txt" },
-    { "src": "/og-image.jpg", "dest": "/public/app-logo.jpg" },
-
-    { "src": "/gma8rxvz51ag299tyz3a81gdutcs6jxj.txt", "dest": "/public/gma8rxvz51ag299tyz3a81gdutcs6jxj.txt" },
-    { "src": "/6d64bcd03ff94a4094bd6f380ad76700.txt", "dest": "/public/6d64bcd03ff94a4094bd6f380ad76700.txt" },
-    { "src": "/yandex_e06a10bdb506dce7.html", "dest": "/public/yandex_e06a10bdb506dce7.html" },
-    { "src": "/lvu83gh7rekn4rmbjrgcyboagigrzx.html", "dest": "/public/lvu83gh7rekn4rmbjrgcyboagigrzx.html" },
-    { "src": "/googleaed1d32c1fbbd602.html", "dest": "/public/googleaed1d32c1fbbd602.html" },
-
-    { "src": "/app-logo.jpg", "dest": "/public/app-logo.jpg" },
-    { "src": "/favicon.ico", "dest": "/public/favicon.ico" },
-    { "src": "/favicon-16x16.png", "dest": "/public/favicon-16x16.png" },
-    { "src": "/favicon-32x32.png", "dest": "/public/favicon-32x32.png" },
-    { "src": "/favicon-48x48.png", "dest": "/public/favicon-48x48.png" }
   ]
 }
