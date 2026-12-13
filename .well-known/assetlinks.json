@@ -1,9 +1,12 @@
 [{
   "relation": ["delegate_permission/common.handle_all_urls"],
-  "target" : { "namespace": "android_app", "package_name": "com.inyeonai.app",
-               "sha256_cert_fingerprints": [
-                 "08:A1:A2:39:A4:46:C3:06:5A:A6:A8:59:7B:8A:E5:15:4A:E7:1E:4A:CC:64:9C:99:F6:BB:79:66:E7:7F:95:DC",
-                 "51:8d:47:19:43:3a:cd:63:4d:a8:2f:ba:8b:23:97:e3:7a:dc:7e:36:ca:16:23:0d:fb:3b:a8:e3:36:07:a5:fa",
-                 "83:2d:5b:1a:72:57:14:61:36:2e:ba:5a:83:a5:7c:6d:c1:b3:87:28:48:c1:8e:17:d7:49:41:4e:1f:5a:b2:7e"
-               ] }
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.inyeonai.app",
+    "sha256_cert_fingerprints": [
+      "08:A1:A2:39:A4:46:C3:06:5A:A6:A8:59:7B:8A:E5:15:4A:E7:1E:4A:CC:64:9C:99:F6:BB:79:66:E7:7F:95:DC",
+      "51:8D:47:19:43:3A:CD:63:4D:A8:2F:BA:8B:23:97:E3:7A:DC:7E:36:CA:16:23:0D:FB:3B:A8:E3:36:07:A5:FA",
+      "83:2D:5B:1A:72:57:14:61:36:2E:BA:5A:83:A5:7C:6D:C1:B3:87:28:48:C1:8E:17:D7:49:41:4E:1F:5A:B2:7E"
+    ]
+  }
 }]
