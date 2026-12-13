@@ -1,39 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#15141a">
   <title>Open in InyeonAI</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/css/styles.css">
   <style>
-    body { font-family: sans-serif; text-align: center; padding: 48px 16px; }
-    .btn { display: inline-block; margin: 8px; padding: 12px 24px; border-radius: 8px;
-           text-decoration: none; background: #000; color: #fff; }
-    .btn.secondary { background: #fff; color: #000; border: 1px solid #000; }
+    .share-wrap { min-height: 100vh; display: flex; flex-direction: column;
+                  align-items: center; justify-content: center; text-align: center;
+                  padding: 2rem 1rem; gap: 1rem; }
+    .share-actions { display: flex; flex-direction: column; gap: .75rem; width: 100%; max-width: 320px; }
     #open { display: none; }
   </style>
 </head>
 <body>
-  <h2>Open this in the InyeonAI app</h2>
-
-  <a id="open" class="btn" href="#">Open in app</a>
-  <p>Don't have the app yet?</p>
-  <a class="btn secondary"
-     href="https://play.google.com/store/apps/details?id=com.inyeonai.app">
-    Get it on Google Play
-  </a>
-
+  <main class="share-wrap">
+    <img src="/assets/logo-mark.png" alt="InyeonAI logo" width="56" height="56">
+    <h1>Open this in InyeonAI</h1>
+    <p>Someone shared something with you. Continue in the app.</p>
+    <div class="share-actions">
+      <a id="open" class="btn-primary" href="#">Open in app</a>
+      <a class="btn-outline" href="https://play.google.com/store/apps/details?id=com.inyeonai.app">Get it on Google Play</a>
+      <a href="/" style="opacity:.7">Visit inyeonai.com</a>
+    </div>
+  </main>
   <script>
     (function () {
-      var m = location.pathname.match(/^\/s\/([0-9a-f]{32})\/?$/);
-      if (!m) return;                       // not a valid token, leave the button hidden
-      var token = m[1];
-      var fallback = encodeURIComponent("https://play.google.com/store/apps/details?id=com.inyeonai.app");
+      var PKG = "com.inyeonai.app"; // must equal applicationId
+      var t = new URLSearchParams(location.search).get("t");
+      if (!t || !/^[0-9a-f]{32}$/.test(t)) return;
+      var play = encodeURIComponent("https://play.google.com/store/apps/details?id=" + PKG);
       var btn = document.getElementById("open");
-      btn.href = "intent://www.inyeonai.com/s/" + token +
-                 "#Intent;scheme=https;package=com.inyeonai.app;" +
-                 "S.browser_fallback_url=" + fallback + ";end";
-      btn.style.display = "inline-block";
+      btn.href = "intent://www.inyeonai.com/s?t=" + t +
+                 "#Intent;scheme=https;package=" + PKG +
+                 ";S.browser_fallback_url=" + play + ";end";
+      btn.style.display = "block";
     })();
   </script>
 </body>
