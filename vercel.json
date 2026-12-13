@@ -17,7 +17,6 @@
   ],
 
   "rewrites": [
-    { "source": "/s/:token", "destination": "/share.html" },
 
     { "source": "/sitemap.xml", "destination": "/public/sitemap.xml" },
     { "source": "/robots.txt", "destination": "/public/robots.txt" },
