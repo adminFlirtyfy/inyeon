@@ -17,7 +17,7 @@
   ],
 
   "rewrites": [
-
+    { "source": "/:type(post|event|community|yeon|profile)/:token([0-9a-f]{32})", "destination": "/share.html" },
     { "source": "/sitemap.xml", "destination": "/public/sitemap.xml" },
     { "source": "/robots.txt", "destination": "/public/robots.txt" },
     { "source": "/llms.txt", "destination": "/public/llms.txt" },
