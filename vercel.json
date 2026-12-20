@@ -13,6 +13,11 @@
       "has": [{ "type": "host", "value": "inyeonai.com" }],
       "destination": "https://www.inyeonai.com/:path",
       "permanent": true
+      
+       "source": "/((?!\\.well-known/assetlinks\\.json).*)",
+      "has": [{ "type": "host", "value": "inyeonai.com" }],
+      "destination": "https://www.inyeonai.com/$1",
+      "permanent": true
     }
   ],
 
