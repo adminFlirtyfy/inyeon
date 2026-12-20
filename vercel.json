@@ -8,17 +8,12 @@
   "trailingSlash": false,
 
   "redirects": [
-    {
-      "source": "/:path(.*)",
-      "has": [{ "type": "host", "value": "inyeonai.com" }],
-      "destination": "https://www.inyeonai.com/:path",
-      "permanent": true
-      
-       "source": "/((?!\\.well-known/assetlinks\\.json).*)",
-      "has": [{ "type": "host", "value": "inyeonai.com" }],
-      "destination": "https://www.inyeonai.com/$1",
-      "permanent": true
-    }
+  {
+    "source": "/:path((?!\\.well-known/assetlinks\\.json).*)",
+    "has": [{ "type": "host", "value": "inyeonai.com" }],
+    "destination": "https://www.inyeonai.com/:path",
+    "permanent": true
+  }
   ],
 
   "rewrites": [
