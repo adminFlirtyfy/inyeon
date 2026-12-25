@@ -9,7 +9,6 @@
   <link rel="canonical" href="https://www.inyeonai.com/">
   <title>InyeonAI – AI Dating &amp; Community App for Meaningful Connections</title>
   <meta name="description" content="InyeonAI is an AI dating and community app. Match by personality and intent, search people in plain language, join local communities and events. Private, secure, free.">
-  <meta name="keywords" content="AI dating app, AI community app, AI person discovery, find someone who loves trekking, personality matching, community threads, private dating app, free psychology tests">
   <meta property="og:type" content="website"><meta property="og:site_name" content="InyeonAI"><meta property="og:url" content="https://www.inyeonai.com/"><meta property="og:title" content="InyeonAI – Match by Personality, Mood and Intent"><meta property="og:description" content="InyeonAI is an AI dating and community app. Match by personality and intent, search people in plain language, join local communities and events. Private, secure, free."><meta property="og:image" content="https://www.inyeonai.com/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="InyeonAI – AI Dating &amp; Community App"><meta name="twitter:description" content="InyeonAI is an AI dating and community app. Match by personality and intent, search people in plain language, join local communities and events. Private, secure, free."><meta name="twitter:image" content="https://www.inyeonai.com/og-image.jpg">
   <meta name="theme-color" content="#15141a">
@@ -21,9 +20,9 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
   {"@type":"Organization","@id":"https://www.inyeonai.com/#organization","name":"InyeonAI","url":"https://www.inyeonai.com","logo":"https://www.inyeonai.com/app-logo.jpg","sameAs":["https://play.google.com/store/apps/details?id=com.inyeonai.app","https://linkedin.com/company/inyeonai","https://www.facebook.com/inyeonai","https://x.com/inyeonai","https://www.instagram.com/inyeonai","https://www.youtube.com/@Inyeonai"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"support@inyeonai.com","url":"https://www.inyeonai.com/support"}},
-  {"@type":"WebSite","@id":"https://www.inyeonai.com/#website","name":"InyeonAI","url":"https://www.inyeonai.com","publisher":{"@id":"https://www.inyeonai.com/#organization"}},
+  {"@type":"WebSite","@id":"https://www.inyeonai.com/#website","name":"InyeonAI","alternateName":["inyeonai.com"],"url":"https://www.inyeonai.com/","publisher":{"@id":"https://www.inyeonai.com/#organization"}},
   {"@type":"MobileApplication","name":"InyeonAI","applicationCategory":"LifestyleApplication","operatingSystem":"Android","downloadUrl":"https://play.google.com/store/apps/details?id=com.inyeonai.app","url":"https://www.inyeonai.com","featureList":["AI matching by mood, intent and personality","AI person discovery in natural language","Community threads and local communities","Events hosted by Yeon organizers","Encrypted local chats","Free psychology tests"],"publisher":{"@id":"https://www.inyeonai.com/#organization"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
-  {"@type":"VideoObject","name":"What is AI Discovery? How InyeonAI finds your match","description":"InyeonAI replaces endless swiping with AI discovery, matching people by mood, intent and personality.","thumbnailUrl":"https://www.inyeonai.com/assets/inyeonai-thumbnail.png","uploadDate":"2026-12-24","duration":"PT1M10S","contentUrl":"https://www.inyeonai.com/assets/inyeonai-ai-discovery-explainer.mp4","publisher":{"@id":"https://www.inyeonai.com/#organization"}}
+  {"@type":"VideoObject","name":"What is AI Discovery? How InyeonAI finds your match","description":"InyeonAI replaces endless swiping with AI discovery, matching people by mood, intent and personality.","thumbnailUrl":"https://www.inyeonai.com/assets/inyeonai-thumbnail.png","uploadDate":"2026-12-24T00:00:00+00:00","duration":"PT1M10S","contentUrl":"https://www.inyeonai.com/assets/inyeonai-ai-discovery-explainer.mp4","publisher":{"@id":"https://www.inyeonai.com/#organization"}}
   ]}
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-N2P28LFGT9"></script>
@@ -35,12 +34,13 @@
     .explainer-hint{position:absolute;left:14px;bottom:60px;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font-size:.8rem;pointer-events:none;transition:opacity .4s ease;}
     .explainer-hint.hide{opacity:0;}
     .explainer-note{margin-top:.9rem;font-size:.85rem;opacity:.7;}
+    h1 .eyebrow{display:block;font-family:system-ui,sans-serif;font-style:normal;font-size:.8rem;line-height:1.5;margin-bottom:1rem;}
   </style>
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a href="index.html" class="logo"><img src="assets/logo-mark.png" alt="InyeonAI logo" class="logo-mark" width="28" height="28"><span class="logo-text"><span class="logo-title">InyeonAI</span><span class="logo-korean">인연</span></span></a>
+      <a href="/" class="logo"><img src="assets/logo-mark.png" alt="InyeonAI logo" class="logo-mark" width="28" height="28"><span class="logo-text"><span class="logo-title">InyeonAI</span><span class="logo-korean">인연</span></span></a>
       <nav class="main-nav" aria-label="Main">
           <a href="features.html">Why</a>
           <a href="how-it-works.html">How it works</a>
@@ -57,12 +57,11 @@
 
   <main>
   <section class="hero">
-    <img src="assets/red-thread-hero.jpg" alt="Two hands reaching toward each other, linked by a glowing red thread" class="hero-image" width="1600" height="1200">
+    <img src="assets/red-thread-hero.jpg" alt="Two hands reaching toward each other, linked by a glowing red thread" class="hero-image" fetchpriority="high" width="1600" height="1200">
     <div class="hero-gradient"></div>
     <div class="veil" style="position:absolute;inset:0;"></div>
     <div class="hero-content">
-      <p class="eyebrow">Free &middot; Private &middot; Real</p>
-      <h1>Destiny doesn&rsquo;t swipe,<span class="block italic text-thread glow-text" style="display:block;">it discovers you</span></h1>
+      <h1><span class="eyebrow">AI Dating &amp; Community App</span>Destiny doesn&rsquo;t swipe,<span class="block italic text-thread glow-text" style="display:block;">it discovers you</span></h1>
       <p class="hero-lead">InyeonAI is an AI dating and community app inspired by the Korean philosophy of inyeon &mdash; the invisible thread connecting two people before they ever meet. Match through mood, intent and personality, or just ask the AI to find someone who loves trekking. Your data stays yours. Your connection is real.</p>
       <div class="hero-cta"><a href="https://play.google.com/store/apps/details?id=com.inyeonai.app" class="btn-primary">Download Free on Android</a><span class="hero-cta-note">Available on Android &middot; iOS coming soon</span></div>
     </div>
@@ -179,19 +178,19 @@
       <h2>Featured on <span class="italic text-muted">the platforms that matter.</span></h2>
       <div class="carousel-wrapper">
         <div class="badge-carousel" id="badgeCarousel">
-          <div class="badge-item"><a href="https://www.producthunt.com/products/inyeon-ai-dating-app?embed=true" target="_blank" rel="noopener"><img alt="Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1129289&theme=light"></a></div>
-          <div class="badge-item"><a href="https://launchigniter.com/product/inyeon-ai-dating-app" target="_blank" rel="noopener"><img src="https://launchigniter.com/api/badge/inyeon-ai-dating-app?theme=light" alt="LaunchIgniter" width="212" height="55"></a></div>
-          <div class="badge-item"><a href="https://www.shipit.buzz/products/inyeon-ai" target="_blank" rel="noopener"><img src="https://www.shipit.buzz/api/products/inyeon-ai/badge?theme=light" alt="Shipit" width="212" height="55"></a></div>
-          <div class="badge-item"><a href="https://toolfame.com/item/inyeon-ai" target="_blank" rel="noopener"><img src="https://toolfame.com/badge-light.svg" alt="Toolfame" style="height:54px; width:auto;"></a></div>
-          <div class="badge-item"><a href="https://frogdr.com/inyeonai.com" target="_blank" rel="noopener"><img src="https://frogdr.com/inyeonai.com/badge-white.svg" alt="FrogDR" width="250" height="54"></a></div>
-          <div class="badge-item"><a href="https://startupfa.me/s/inyeon-ai" target="_blank" rel="noopener"><img src="https://startupfa.me/images/logo.svg" alt="Startup Fame" width="208" height="36"></a></div>
-          <div class="badge-item"><a href="https://findly.tools/inyeon-ai" target="_blank" rel="noopener"><img src="https://findly.tools/badges/findly-tools-badge-light.svg" alt="Findly" width="175" height="55"></a></div>
-          <div class="badge-item"><a href="https://twelve.tools" target="_blank" rel="noopener"><img src="https://twelve.tools/badge1-white.svg" alt="Twelve Tools" width="200" height="54"></a></div>
-          <div class="badge-item"><a href="https://wired.business" target="_blank" rel="noopener"><img src="https://wired.business/badge3-light.svg" alt="Wired Business" width="200" height="54"></a></div>
-          <div class="badge-item"><a href="https://openhunts.com" target="_blank" rel="noopener"><img alt="OpenHunts Club" height="105" src="https://cdn.openhunts.com/badges/club.webp" style="width:195px; height:auto;"></a></div>
-          <div class="badge-item"><a href="https://fazier.com" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light" width="250" alt="Fazier badge"></a></div>
-          <div class="badge-item"><a href="https://tooldisk.com" target="_blank" rel="noopener"><img src="https://tooldisk.com/badge/badge_transparent.svg" alt="Featured on ToolDisk.com" width="200" height="54"></a></div>
-          <div class="badge-item"><a href="https://launchnest.io/p/inyeonai" target="_blank" rel="noopener"><img src="https://launchnest.io/badge/inyeonai.svg?variant=featured" alt="InyeonAI on LaunchNest" width="220" height="56"></a></div>
+          <div class="badge-item"><a href="https://www.producthunt.com/products/inyeon-ai-dating-app?embed=true" target="_blank" rel="noopener"><img loading="lazy" alt="Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1129289&theme=light"></a></div>
+          <div class="badge-item"><a href="https://launchigniter.com/product/inyeon-ai-dating-app" target="_blank" rel="noopener"><img loading="lazy" src="https://launchigniter.com/api/badge/inyeon-ai-dating-app?theme=light" alt="LaunchIgniter" width="212" height="55"></a></div>
+          <div class="badge-item"><a href="https://www.shipit.buzz/products/inyeon-ai" target="_blank" rel="noopener"><img loading="lazy" src="https://www.shipit.buzz/api/products/inyeon-ai/badge?theme=light" alt="Shipit" width="212" height="55"></a></div>
+          <div class="badge-item"><a href="https://toolfame.com/item/inyeon-ai" target="_blank" rel="noopener"><img loading="lazy" src="https://toolfame.com/badge-light.svg" alt="Toolfame" style="height:54px; width:auto;"></a></div>
+          <div class="badge-item"><a href="https://frogdr.com/inyeonai.com" target="_blank" rel="noopener"><img loading="lazy" src="https://frogdr.com/inyeonai.com/badge-white.svg" alt="FrogDR" width="250" height="54"></a></div>
+          <div class="badge-item"><a href="https://startupfa.me/s/inyeon-ai" target="_blank" rel="noopener"><img loading="lazy" src="https://startupfa.me/images/logo.svg" alt="Startup Fame" width="208" height="36"></a></div>
+          <div class="badge-item"><a href="https://findly.tools/inyeon-ai" target="_blank" rel="noopener"><img loading="lazy" src="https://findly.tools/badges/findly-tools-badge-light.svg" alt="Findly" width="175" height="55"></a></div>
+          <div class="badge-item"><a href="https://twelve.tools" target="_blank" rel="noopener"><img loading="lazy" src="https://twelve.tools/badge1-white.svg" alt="Twelve Tools" width="200" height="54"></a></div>
+          <div class="badge-item"><a href="https://wired.business" target="_blank" rel="noopener"><img loading="lazy" src="https://wired.business/badge3-light.svg" alt="Wired Business" width="200" height="54"></a></div>
+          <div class="badge-item"><a href="https://openhunts.com" target="_blank" rel="noopener"><img loading="lazy" alt="OpenHunts Club" height="105" src="https://cdn.openhunts.com/badges/club.webp" style="width:195px; height:auto;"></a></div>
+          <div class="badge-item"><a href="https://fazier.com" target="_blank" rel="noopener"><img loading="lazy" src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light" width="250" alt="Fazier badge"></a></div>
+          <div class="badge-item"><a href="https://tooldisk.com" target="_blank" rel="noopener"><img loading="lazy" src="https://tooldisk.com/badge/badge_transparent.svg" alt="Featured on ToolDisk.com" width="200" height="54"></a></div>
+          <div class="badge-item"><a href="https://launchnest.io/p/inyeonai" target="_blank" rel="noopener"><img loading="lazy" src="https://launchnest.io/badge/inyeonai.svg?variant=featured" alt="InyeonAI on LaunchNest" width="220" height="56"></a></div>
         </div>
         <button class="carousel-nav prev" type="button" aria-label="Previous">‹</button>
         <button class="carousel-nav next" type="button" aria-label="Next">›</button>
